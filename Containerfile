@@ -54,5 +54,6 @@ RUN chmod +x /usr/local/bin/emacs-entrypoint.sh
 
 WORKDIR /workspace
 
-ENTRYPOINT ["/usr/bin/dbus-run-session", "/usr/local/bin/emacs-entrypoint.sh"]
+#ENTRYPOINT ["/usr/bin/dbus-run-session", "/usr/local/bin/emacs-entrypoint.sh"]
+ENTRYPOINT ["/usr/bin/dbus-run-session", "/usr/bin/tmux"]
 
