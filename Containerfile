@@ -41,7 +41,7 @@ RUN pacman -Syu --noconfirm \
   ttf-hack-nerd \
   adobe-source-code-pro-fonts \
   emacs-wayland \
-  bubblewrap-suid
+  bubblewrap
 
 ENV XDG_RUNTIME_DIR=/tmp
 ENV WAYLAND_DISPLAY=wayland-0
